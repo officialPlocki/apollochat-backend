@@ -1,0 +1,15 @@
+{
+  "credentials":{
+    "database":"database",
+    "password":"password",
+    "host":"localhost:27017",
+    "user":"root"
+  },
+  "options":{
+    "authSource":"admin",
+    "retryWrites":"true",
+    "authMechanism":"SCRAM-SHA-1",
+    "w":"majority"
+  },
+  "mapperVersion":"1.0"
+}
